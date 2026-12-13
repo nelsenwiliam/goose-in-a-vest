@@ -1,3 +1,5 @@
+"""Writes one deadpan excuse for being late to /output/entry.txt."""
+
 import os
 
 LINE = "Sorry, a goose in a hi-vis vest was directing traffic in my driveway \u2014 nobody outranks a goose in a vest."
